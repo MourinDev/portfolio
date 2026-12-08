@@ -2,10 +2,11 @@ import { CodeWindow } from "@/components/code-window";
 import { CommitGrid } from "@/components/commit-grid";
 import { ArrowUpRight, GitHubIcon, LinkedInIcon } from "@/components/icons";
 import { Chips, ProjectCard } from "@/components/project-card";
-import { featured, links, principles, python, stack } from "@/content/site";
+import { featured, links, principles, python, stack, syntex } from "@/content/site";
 
 const nav = [
   { href: "#projetos", label: "Projetos" },
+  { href: "#experiencia", label: "Experiência" },
   { href: "#como-trabalho", label: "Como trabalho" },
   { href: "#sobre", label: "Sobre" },
   { href: "#contato", label: "Contato" },
@@ -94,7 +95,8 @@ export default function Home() {
                 ao <span className="text-accent">deploy.</span>
               </h1>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-                Sou o Felipe Moura, formado em Engenharia de Software pela Uniceplac (2026). Construo sistemas web com
+                Sou o Felipe Moura, formado em Engenharia de Software pela Uniceplac (2026) e cofundador da Syntex. Construo
+                sistemas web com
                 Python, TypeScript, Next.js e PostgreSQL, e estou procurando minha primeira vaga como desenvolvedor
                 júnior.
               </p>
@@ -152,6 +154,28 @@ export default function Home() {
               <ProjectCard key={project.slug} project={project} />
             ))}
           </div>
+        </section>
+
+        {/* Experiência */}
+        <section aria-labelledby="experiencia" className="mx-auto max-w-6xl px-5 pb-20 sm:px-8 lg:pb-28">
+          <SectionTitle id="experiencia" label="Experiência" title="Cofundador da Syntex" />
+          <article className="mt-10 grid gap-10 rounded-2xl border border-line bg-surface p-6 sm:p-8 lg:grid-cols-[1fr_1.2fr]">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[0.08em] text-accent">{syntex.since}</p>
+              <h3 className="mt-2 text-2xl font-bold tracking-tight">{syntex.role}</h3>
+              <p className="mt-1 text-ink-2">{syntex.company}</p>
+              <p className="mt-4 leading-relaxed text-muted">{syntex.summary}</p>
+              <Chips items={syntex.stack} className="mt-6" />
+            </div>
+            <ul className="space-y-4 self-center text-ink-2">
+              {syntex.doing.map((item) => (
+                <li key={item} className="flex gap-3 leading-relaxed">
+                  <span aria-hidden="true" className="mt-2.5 size-1.5 shrink-0 rounded-full bg-accent" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
         </section>
 
         {/* Como trabalho */}

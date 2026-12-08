@@ -127,6 +127,21 @@ export const python: Project[] = [
   },
 ];
 
+export const syntex = {
+  role: "Cofundador e desenvolvedor",
+  company: "SYNTEX Technology Partners",
+  since: "desde set. 2026",
+  summary:
+    "Empresa de sites, sistemas e automações com IA para pequenos negócios, que abri com um sócio. Já temos dois projetos com clientes.",
+  doing: [
+    "Desenvolvo os sites e landing pages, do layout ao deploy na Vercel.",
+    "Criei o Syntex Ads, que valida se uma oferta dá lucro antes de gastar com anúncio.",
+    "Estou desenvolvendo o Syntex Atende, um atendente com IA no WhatsApp para clínicas.",
+    "Participo do atendimento aos clientes: proposta, contrato, prazos e entrega.",
+  ],
+  stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL", "IA"],
+};
+
 export const principles = [
   {
     title: "Travas antes das telas",
